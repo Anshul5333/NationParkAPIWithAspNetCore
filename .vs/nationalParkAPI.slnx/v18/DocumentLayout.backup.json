@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88437442-E651-9A84-EDA4-A9D15975D00B}|nationalParkAPI\\nationalParkAPI.csproj|d:\\dcs\\changdigarh\\nationalparkapi\\nationalparkapi\\nationalparkapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88437442-E651-9A84-EDA4-A9D15975D00B}|nationalParkAPI\\nationalParkAPI.csproj|solutionrelative:nationalparkapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4BFF09-3054-4899-A4B2-3FCCD0273B29}|NationalParkWebApp\\NationalParkWebApp.csproj|d:\\dcs\\changdigarh\\nationalparkapi\\nationalparkapi\\nationalparkwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4BFF09-3054-4899-A4B2-3FCCD0273B29}|NationalParkWebApp\\NationalParkWebApp.csproj|solutionrelative:nationalparkwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88437442-E651-9A84-EDA4-A9D15975D00B}|nationalParkAPI\\nationalParkAPI.csproj|d:\\dcs\\changdigarh\\nationalparkapi\\nationalparkapi\\nationalparkapi\\configureswaggeroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88437442-E651-9A84-EDA4-A9D15975D00B}|nationalParkAPI\\nationalParkAPI.csproj|solutionrelative:nationalparkapi\\configureswaggeroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88437442-E651-9A84-EDA4-A9D15975D00B}|nationalParkAPI\\nationalParkAPI.csproj|d:\\dcs\\changdigarh\\nationalparkapi\\nationalparkapi\\nationalparkapi\\nationalparkapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{88437442-E651-9A84-EDA4-A9D15975D00B}|nationalParkAPI\\nationalParkAPI.csproj|solutionrelative:nationalparkapi\\nationalparkapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\nationalParkAPI\\Program.cs",
+              "RelativeDocumentMoniker": "nationalParkAPI\\Program.cs",
+              "ToolTip": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\nationalParkAPI\\Program.cs",
+              "RelativeToolTip": "nationalParkAPI\\Program.cs",
+              "ViewState": "AgIAAGMAAAAAZ2ZmZiYwwHcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T03:38:59.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\NationalParkWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "NationalParkWebApp\\Program.cs",
+              "ToolTip": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\NationalParkWebApp\\Program.cs",
+              "RelativeToolTip": "NationalParkWebApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T03:38:23.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfigureSwaggerOptions.cs",
+              "DocumentMoniker": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\nationalParkAPI\\ConfigureSwaggerOptions.cs",
+              "RelativeDocumentMoniker": "nationalParkAPI\\ConfigureSwaggerOptions.cs",
+              "ToolTip": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\nationalParkAPI\\ConfigureSwaggerOptions.cs",
+              "RelativeToolTip": "nationalParkAPI\\ConfigureSwaggerOptions.cs",
+              "ViewState": "AgIAAAwAAAAAHjMzMzPjvxYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T03:32:29.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "nationalParkAPI.csproj",
+              "DocumentMoniker": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\nationalParkAPI\\nationalParkAPI.csproj",
+              "RelativeDocumentMoniker": "nationalParkAPI\\nationalParkAPI.csproj",
+              "ToolTip": "D:\\DCS\\Changdigarh\\NationalParkAPI\\nationalParkAPI\\nationalParkAPI\\nationalParkAPI.csproj",
+              "RelativeToolTip": "nationalParkAPI\\nationalParkAPI.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAABUPRYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T18:37:17.306Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

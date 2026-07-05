@@ -1,0 +1,205 @@
+[
+  {
+    "ContainingType": "nationalParkAPI.Controllers.NationalParkController",
+    "Method": "GetNationParks",
+    "RelativePath": "api/NationalPark",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.NationalParkController",
+    "Method": "CreateNationalPark",
+    "RelativePath": "api/NationalPark",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nationalPrakDto",
+        "Type": "nationalParkAPI.Models.DTOs.NationalPrakDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.NationalParkController",
+    "Method": "UpdateNationalPark",
+    "RelativePath": "api/NationalPark",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nationalPrakDto",
+        "Type": "nationalParkAPI.Models.DTOs.NationalPrakDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.NationalParkController",
+    "Method": "GetNationalPark",
+    "RelativePath": "api/NationalPark/{nationalParkId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nationalParkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetNationalPark"
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.NationalParkController",
+    "Method": "DeleteNationalPark",
+    "RelativePath": "api/NationalPark/{nationalParkId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nationalParkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.TrailController",
+    "Method": "GetTrails",
+    "RelativePath": "api/trail",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.TrailController",
+    "Method": "CreateTrail",
+    "RelativePath": "api/trail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trailDto",
+        "Type": "nationalParkAPI.Models.DTOs.TrailDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.TrailController",
+    "Method": "UpdateTrail",
+    "RelativePath": "api/trail",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trailDto",
+        "Type": "nationalParkAPI.Models.DTOs.TrailDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.TrailController",
+    "Method": "GetTrail",
+    "RelativePath": "api/trail/{trailId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trailId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetTrail"
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.TrailController",
+    "Method": "DeleteTrail",
+    "RelativePath": "api/trail/{trailId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trailId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.AccountController",
+    "Method": "Login",
+    "RelativePath": "api/user/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "nationalParkAPI.Models.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.AccountController",
+    "Method": "Register",
+    "RelativePath": "api/user/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "nationalParkAPI.Models.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "nationalParkAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[nationalParkAPI.WeatherForecast, nationalParkAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

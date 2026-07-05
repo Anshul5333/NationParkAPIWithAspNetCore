@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "nationalParkAPI\\nationalParkAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NationalParkWebApp\\NationalParkWebApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
